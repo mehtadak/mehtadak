@@ -1,8 +1,8 @@
 # Hi, I'm Daksh Mehta
 
-I'm a senior at Michigan State University studying computer science with a minor in game development. I'm especially interested in data engineering, backend development, and AI agents.
+I recently graduated from Michigan State University with a major in computer science and a minor in game development. I'm especially interested in data engineering, backend development, and AI agents.
 
-During my internship at i-Customer, I built pipelines that pulled data from HubSpot and other web sources into PostgreSQL. I used Python to clean more than 17 million rows of data for reporting.
+During my internship at i-Customer, I built pipelines that pulled data from HubSpot and other web sources into PostgreSQL. 
 
 ### A few things I've built
 
